@@ -1,0 +1,93 @@
+@import "./variables.css";
+@import "./fonts.css";
+
+/* Reset general */
+*, *::before, *::after{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+}
+
+h1, h2, h3, h4, h5, h6, p {
+    margin: 0;
+}
+
+/* Estilos base */
+html{
+    font-size: 100%;
+}
+
+body{
+    font-family: var(--font-body);
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-regular);
+    line-height: var(--leading-normal);
+    color: var(--color-text);
+    background-color: var(--color-background);
+    min-height: 100vh;
+}
+
+/* Titulos */
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    font-weight: var(--font-weight-semibold);
+    line-height: var(--leading-tight);
+}
+
+h1{
+    font-size: var(--text-h1);
+}
+
+h2{
+    font-size: var(--text-h2);
+}
+
+h3{
+    font-size: var(--text-h3);
+}
+
+/* Multimedia */
+img, picture, video, svg{
+    display: block;
+    max-width: 100%;
+}
+
+img, video{
+    height: auto;
+}
+
+/* Elementos interactivos */
+button, input, textarea, select{
+    font: inherit;
+}
+
+button{
+    cursor: pointer;
+}
+
+a{
+    color: inherit;
+}
+
+/* accesibilidad */
+:focus-visible{
+    outline: 3px solid var(--color-primary);
+    outline-offset: 4px;
+}
+
+::selection{
+    color: var(--color-white);
+    background-color: var(--color-primary);
+}
+
+/* Movimiento reducido */
+@media (prefers-reduced-motion: reduce){
+    *, *::before, *::after{
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}

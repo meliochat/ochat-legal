@@ -1,0 +1,77 @@
+:root {
+    /* Paleta de colores */
+    --color-obsidian: #19191D;
+    --color-burgundy: #502C39;
+    --color-wine: #754653;
+    --color-champagne: #C6B49A;
+    --color-ivory: #F3EEE7;
+    --color-white: #FFFFFF;
+
+    /* Colores semánticos */
+    --color-primary: var(--color-burgundy);
+    --color-primary-hover: var(--color-wine);
+    --color-accent: var(--color-champagne);
+    --color-background: var(--color-ivory);
+    --color-background-dark: var(--color-obsidian);
+    --color-text: var(--color-obsidian);
+    --color-text-light: var(--color-ivory);
+    --color-text-on-primary: var(--color-white);
+
+    /* Tipografías */
+    --font-heading: "Cormorant Garamond", Georgia, serif;
+    --font-body: "Inter", Arial, sans-serif;
+
+    /* Escala tipográfica */
+    --text-sm: 0.875rem;
+    --text-base: 1.125rem;
+    --text-lg: 1.25rem;
+    --text-xl: 1.5rem;
+    --text-h3: 1.75rem;
+    --text-h2: 2.25rem;
+    --text-h1: 3rem;
+    --text-display: 3.5rem;
+
+    /* Pesos tipográficos */
+    --font-weight-regular: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+
+    /* Altura de línea */
+    --leading-tight: 1.2;
+    --leading-normal: 1.6;
+    --leading-relaxed: 1.8;
+
+    /* Espacios */
+    --spacing-xs: 0.25rem;
+    --spacing-sm: 0.5rem;
+    --spacing-md: 1rem;
+    --spacing-lg: 1.5rem;
+    --spacing-xl: 2rem;
+    --spacing-2xl: 3rem;
+    --spacing-3xl: 4rem;
+    --spacing-4xl: 6rem;
+
+    /* Bordes */
+    --radius-sm: 0.25rem;
+    --radius-md: 0.5rem;
+    --radius-lg: 0.75rem;
+    --radius-full: 9999px;
+    --border-width: 1px;
+    --color-border: #D8CEC2;
+
+    /* Sombras */
+    --shadow-sm: 0 2px 8px rgba(25, 25, 29, 0.06);
+    --shadow-md: 0 6px 20px rgba(25, 25, 29, 0.10);
+    --shadow-lg: 0 12px 32px rgba(25, 25 29, 0.18);
+
+    /* Transiciones */
+    --transition-fast: 150ms ease;
+    --transition-normal: 250ms ease;
+    --transition-slow: 400ms ease;
+
+    /* Dimensiones del layout */
+    --container-max-width: 80rem;
+    --content-max-width: 45rem;
+    --header-height: 5rem;
+}
