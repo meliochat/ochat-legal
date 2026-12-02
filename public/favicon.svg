@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+    <rect
+        width="100"
+        height="100"
+        rx="16"
+        fill="#19191D"
+    />
+    <g
+        transform="translate(20 10)"
+        fill="none"
+        stroke="#C6B49A"
+        stroke-width="4"
+        stroke-linejoin="round"
+    >
+        <path d="M4 3H16L30 24 44 3H56L36 36V62H24V36Z" />
+        <path d="M30 24 56 41V60L30 77 4 60V41L16 32" />
+    </g>
+</svg>

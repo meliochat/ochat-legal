@@ -1,11 +1,15 @@
+import Logo from './components/ui/Logo/Logo'
+
 function App(){
   return (
-    <main>
-      <h1>Yanina Ochat</h1>
-      <h2>Estudio Jurídico</h2>
-      <h3>Asesoramiento previsional</h3>
-      <p>Derechos que merecen ser escuchados.</p>
-      <button>Solicitar un turno</button>
+    <main
+      style={{
+        backgroundColor: 'var(--color-background-dark)',
+        padding: 'var(--spacing-xl)',
+        minHeight: '100vh',
+      }}
+    >
+      <Logo />
     </main>
   )
 }
