@@ -9,14 +9,21 @@
     margin-inline: auto;
     padding-inline: var(--spacing-xl);
     display: grid;
-    grid-template-columns: 0.85fr 1.15fr;
-    align-items: center;
-    gap: var(--spacing-3xl);
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    grid-template-areas:
+        "visual content"
+        "registrations actions"
+        "quote quote";
+    align-items: stretch;
+    column-gap: var(--spacing-3xl);
+    row-gap: var(--spacing-xl);
 }
 
 /* Fotografía */
 .visual {
     min-width: 0;
+    align-self: start;
+
 }
 
 .imageFrame {
@@ -195,5 +202,173 @@
 
     .quote {
         padding: var(--spacing-lg);
+    }
+}
+
+/* Formación y trayectoria profesional */
+.credentials {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--spacing-md);
+    width: 100%;
+}
+
+.credential {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-sm);
+    padding: var(--spacing-lg);
+    background-color: var(--color-ivory);
+    color: var(--color-primary);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    text-align: center;
+}
+
+.experienceNumber {
+    font-family: var(--font-heading);
+    font-size: 4.5rem;
+    font-weight: var(--font-weight-medium);
+    line-height: 1;
+}
+
+.universityName {
+    font-family: var(--font-heading);
+    font-size: var(--text-h2);
+    font-weight: var(--font-weight-medium);
+    line-height: 1;
+}
+
+.credentialLabel {
+    color: var(--color-wine);
+    font-size: var(--text-sm);
+    line-height: var(--leading-normal);
+}
+
+.credential svg {
+    color: var(--color-wine);
+    stroke-width: 1.5;
+}
+
+/* Matrículas profesionales */
+.registrations {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    padding: var(--spacing-lg);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+}
+
+.registrationsTitle {
+    margin-bottom: var(--spacing-md);
+    font-size: var(--text-xl);
+    font-weight: var(--font-weight-medium);
+    color: var(--color-primary);
+}
+
+.registration {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    padding-block: var(--spacing-md);
+}
+
+.registration + .registration {
+    border-top: 1px solid var(--color-border);
+}
+
+.registration svg {
+    flex-shrink: 0;
+    color: var(--color-wine);
+    stroke-width: 1.5;
+}
+
+.registrationInfo {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+}
+
+.jurisdiction {
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-primary);
+}
+
+.registrationNumber {
+    font-size: var(--text-base);
+    color: var(--color-text);
+}
+
+.pending {
+    font-size: var(--text-sm);
+    color: var(--color-wine);
+    font-style: italic;
+}
+
+@media (max-width: 30rem) {
+    .credentials {
+        grid-template-columns: 1fr;
+    }
+
+    .registrations {
+        padding: var(--spacing-md);
+    }
+}
+
+/* Distribución de las áreas */
+.visual {
+    grid-area: visual;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 0;
+    align-self: stretch;
+}
+
+.content {
+    grid-area: content;
+    justify-content: center;
+}
+
+.registrations {
+    grid-area: registrations;
+    justify-content: space-between;
+}
+
+.actions {
+    grid-area: actions;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: var(--spacing-lg);
+    min-width: 0;
+}
+
+.quote {
+    grid-area: quote;
+}
+
+@media (max-width: 48rem) {
+    .container {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-areas:
+            "visual"
+            "content"
+            "registrations"
+            "actions"
+            "quote";
+        gap: var(--spacing-xl);
+    }
+
+    .actions > button {
+        width: 100%;
+    }
+
+    .registrations {
+        width: 100%;
     }
 }

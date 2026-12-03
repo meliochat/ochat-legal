@@ -1,0 +1,216 @@
+/* Sección principal */
+.section {
+    padding-block: var(--spacing-4xl);
+    background-color: var(--color-ivory);
+    color: var(--color-text);
+}
+
+.container {
+    max-width: var(--container-max-width);
+    margin-inline: auto;
+    padding-inline: var(--spacing-xl);
+}
+
+/* Encabezado */
+.heading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-2xl);
+    text-align: center;
+}
+
+.eyebrow {
+    color: var(--color-wine);
+    font-size: var(--text-sm);
+    font-weight: var(--font-weight-medium);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+
+.title {
+    font-size: clamp(2.25rem, 1.5rem + 2vw, 3.75rem);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.15;
+}
+
+.description {
+    max-width: var(--content-max-width);
+    font-size: var(--text-base);
+    line-height: var(--leading-relaxed);
+}
+
+/* Acordeón */
+.accordion {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+    max-width: 58rem;
+    margin-inline: auto;
+}
+
+.item {
+    background-color: var(--color-white);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    transition:
+        border-color var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.item:hover {
+    border-color: var(--color-wine);
+}
+
+.itemOpen {
+    border-color: var(--color-wine);
+    box-shadow: var(--shadow-sm);
+}
+
+/* Preguntas */
+.questionHeading {
+    margin: 0;
+    font-family: var(--font-body);
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+}
+
+.question {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--spacing-lg);
+    width: 100%;
+    min-height: 4.5rem;
+    padding: var(--spacing-lg);
+    background-color: transparent;
+    color: var(--color-primary);
+    border: none;
+    border-radius: var(--radius-sm);
+    text-align: left;
+    font-weight: var(--font-weight-medium);
+    line-height: var(--leading-normal);
+    cursor: pointer;
+}
+
+.question svg {
+    flex-shrink: 0;
+    color: var(--color-wine);
+    stroke-width: 1.5;
+}
+
+/* Animación de las respuestas */
+.answerWrapper {
+    display: grid;
+    grid-template-rows: 0fr;
+    opacity: 0;
+    visibility: hidden;
+    transition:
+        grid-template-rows var(--transition-normal),
+        opacity var(--transition-normal),
+        visibility var(--transition-normal);
+}
+
+.itemOpen .answerWrapper {
+    grid-template-rows: 1fr;
+    opacity: 1;
+    visibility: visible;
+}
+
+.answerInner {
+    min-height: 0;
+    overflow: hidden;
+}
+
+.answer {
+    padding: 0 var(--spacing-lg) var(--spacing-lg);
+    font-size: var(--text-base);
+    line-height: var(--leading-relaxed);
+}
+
+/* Transición hacia Contacto */
+.footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-md);
+    margin-top: var(--spacing-3xl);
+    text-align: center;
+}
+
+.footerTitle {
+    color: var(--color-primary);
+    font-size: var(--text-h2);
+    font-weight: var(--font-weight-medium);
+}
+
+.footer p {
+    font-size: var(--text-base);
+    line-height: var(--leading-normal);
+}
+
+.arrowButton {
+    display: grid;
+    place-items: center;
+    width: 3.5rem;
+    height: 3.5rem;
+    margin-top: var(--spacing-sm);
+    color: var(--color-wine);
+    background-color: transparent;
+    border: 1px solid var(--color-wine);
+    border-radius: var(--radius-full);
+    transition:
+        background-color var(--transition-normal),
+        color var(--transition-normal),
+        transform var(--transition-normal);
+}
+
+.arrowButton:hover {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    transform: translateY(4px);
+}
+
+/* Celulares */
+@media (max-width: 48rem) {
+    .section {
+        padding-block: var(--spacing-2xl);
+    }
+
+    .container {
+        padding-inline: var(--spacing-lg);
+    }
+
+    .question {
+        gap: var(--spacing-md);
+        padding: var(--spacing-md);
+    }
+
+    .answer {
+        padding: 0 var(--spacing-md) var(--spacing-md);
+    }
+
+    .footer {
+        margin-top: var(--spacing-2xl);
+    }
+}
+
+/* Celulares pequeños */
+@media (max-width: 30rem) {
+    .container {
+        padding-inline: var(--spacing-md);
+    }
+}
+
+/* Accesibilidad */
+@media (prefers-reduced-motion: reduce) {
+    .answerWrapper,
+    .arrowButton {
+        transition: none;
+    }
+
+    .arrowButton:hover {
+        transform: none;
+    }
+}
