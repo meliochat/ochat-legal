@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react'
-import { Accessibility as AccessibilityIcon, X } from 'lucide-react'
+import { Type, X } from 'lucide-react'
 
 import { useFontSize } from '../../../hooks/useFontSize'
 
@@ -40,8 +40,8 @@ function Accessibility() {
             aria-expanded={isOpen}
             aria-controls="accessibility-panel"
         >
-            <AccessibilityIcon size={21} aria-hidden="true" />
-            <span>Accesibilidad</span>
+            <Type size={20} aria-hidden="true" />
+            <span>Tamaño del texto</span>
         </button>
 
         <div

@@ -1,0 +1,193 @@
+.hero {
+    position: relative;
+    background-color: var(--color-background-dark);
+    color: var(--color-text-light);
+    padding-block: var(--spacing-3xl);
+}
+
+.container {
+    max-width: var(--container-max-width);
+    margin-inline: auto;
+    padding-inline: var(--spacing-xl);
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: var(--spacing-3xl);
+}
+
+/* Contenido principal */
+.content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--spacing-lg);
+    min-width: 0;
+}
+
+.eyebrow {
+    color: var(--color-champagne);
+    font-size: var(--text-sm);
+    font-weight: var(--font-weight-medium);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+
+.title {
+    font-size: clamp(2.75rem, 1.8rem + 3vw, 5rem);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.08;
+    max-width: 12ch;
+}
+
+.title em {
+    color: var(--color-champagne);
+    font-weight: var(--font-weight-regular);
+}
+
+.description {
+    max-width: 34rem;
+    font-size: var(--text-lg);
+    line-height: var(--leading-relaxed);
+    color: var(--color-ivory);
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-md);
+    margin-top: var(--spacing-sm);
+}
+
+/* Fotografía profesional */
+.visual {
+    min-width: 0;
+    position: relative;
+}
+
+.imageFrame {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    background-color: var(--color-primary);
+    border: 1px solid var(--color-champagne);
+    padding: var(--spacing-sm);
+}
+
+.imageFrame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 35%;
+}
+
+.imageCaption {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+    margin-top: var(--spacing-md);
+}
+
+.professionalName {
+    font-family: var(--font-heading);
+    font-size: var(--text-xl);
+    color: var(--color-champagne);
+}
+
+.professionalRole {
+    font-size: var(--text-sm);
+    color: var(--color-ivory);
+}
+
+  /* Información complementaria */
+
+.info {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--spacing-lg);
+    padding-top: var(--spacing-lg);
+    border-top: 1px solid rgba(198, 180, 154, 0.25);
+}
+
+.infoItem {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    color: var(--color-champagne);
+    font-size: 1rem;
+}
+
+.infoItem svg {
+    flex-shrink: 0;
+}
+
+  /* Accesibilidad */
+.hero :focus-visible {
+    outline-color: var(--color-champagne);
+}
+
+  /* Tablets */
+@media (max-width: 64rem) {
+    .container {
+        gap: var(--spacing-xl);
+    }
+
+    .actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}
+
+  /* Dispositivos móviles */
+@media (max-width: 48rem) {
+    .hero {
+        padding-block: var(--spacing-xl);
+    }
+
+    .container {
+        grid-template-columns: 1fr;
+        padding-inline: var(--spacing-lg);
+        gap: var(--spacing-xl);
+    }
+
+    .title {
+        max-width: 100%;
+    }
+
+    .description {
+        font-size: var(--text-base);
+    }
+
+    .actions {
+        width: 100%;
+    }
+
+    .visual {
+        width: 100%;
+        max-width: 30rem;
+        margin-inline: auto;
+    }
+
+    .imageFrame {
+        aspect-ratio: 4 / 3;
+    }
+
+    .info {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--spacing-md);
+    }
+}
+
+  /* Pantallas pequeñas */
+@media (max-width: 30rem) {
+    .container {
+        padding-inline: var(--spacing-md);
+    }
+
+    .title {
+        font-size: 2.5rem;
+    }
+}

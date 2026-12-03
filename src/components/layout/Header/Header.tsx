@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Menu, X, ArrowUpRight } from 'lucide-react'
 import Accessibility from '../../ui/Accessibility/Accessibility'
+import { useHeroVisibility } from '../../../hooks/useHeroVisibility'
 import Logo from '../../ui/Logo/Logo'
 import Button from '../../ui/Buttton/Button'
 import styles from './Header.module.css'
@@ -15,8 +16,20 @@ const navigation = [
 
 function Header(){
     const [isMenuOpen, setIsMenuOpen] = useState(false)
+    const hasPassedHero = useHeroVisibility()
     function closeMenu(){
         setIsMenuOpen(false)
+    }
+    function handleGoHome() {
+        closeMenu()
+        window.scrollTo({
+            top: 0,
+            behavior: window.matchMedia(
+                '(prefers-reduced-motion: reduce)'
+            ).matches
+                ? 'instant'
+                : 'smooth',
+        })
     }
     function handleAppointment(){
         closeMenu()
@@ -24,13 +37,16 @@ function Header(){
     }
 
     return (
-        <header className={styles.header}>
+        <header id="site-header" className={styles.header}>
             <div className={styles.container}>
                 <a
                     href="#inicio"
                     className={styles.brand}
-                    aria-label="Yanina Ochat - Inicio"
-                    onClick={closeMenu}
+                    aria-label="Yanina Ochat - Volver al inicio"
+                    onClick={(event) => {
+                        event.preventDefault()
+                        handleGoHome()
+                    }}
                 >
                     <Logo />
                 </a>
@@ -70,14 +86,21 @@ function Header(){
                         </a>
                     ))}
                     <Accessibility />
-                    <Button
-                        theme="dark"
-                        size="sm"
-                        onClick={handleAppointment}
+                    <div
+                        className={`${styles.appointment} ${
+                        hasPassedHero ? styles.appointmentVisible : ''
+                        }`}
+                        inert={!hasPassedHero}
                     >
-                        Solicitar turno
-                        <ArrowUpRight size={18} aria-hidden="true" />
-                    </Button>
+                        <Button
+                            theme="dark"
+                            size="sm"
+                            onClick={handleAppointment}
+                        >
+                            Solicitar turno
+                            <ArrowUpRight size={18} aria-hidden="true" />
+                        </Button>
+                    </div>
                 </nav>
             </div>
         </header>

@@ -1,14 +1,16 @@
 import Header from './components/layout/Header/Header'
+import Hero from './sections/Hero/Hero'
 
-function App(){
+function App() {
   return (
     <>
-    <Header />
-    <main id="inicio">
-      {/* Aquí va la portada */}
-    </main>
+      <Header />
+
+      <main id="inicio">
+        <Hero />
+      </main>
     </>
   )
 }
 
-export default App;
+export default App

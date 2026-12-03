@@ -124,3 +124,37 @@
         min-width: 0;
     }
 }
+
+/* Botón contextual de turnos */
+.appointment {
+    display: none;
+}
+
+.appointmentVisible {
+    display: flex;
+    flex-shrink: 0;
+    animation: appointmentEnter 250ms ease both;
+}
+
+@keyframes appointmentEnter {
+    from {
+        opacity: 0;
+        transform: translateY(-6px);
+        }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@media (max-width: 85rem) {
+    .appointmentVisible {
+        width: 100%;
+        margin-top: var(--spacing-md);
+    }
+
+    .appointment button {
+        width: 100%;
+    }
+}
