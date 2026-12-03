@@ -1,0 +1,61 @@
+/* Aparición suave */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* Aparición con desplazamiento vertical */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(16px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Animaciones iniciales */
+.animate-fade {
+    animation: fadeIn 600ms ease both;
+}
+
+.animate-up {
+    animation: fadeInUp 600ms ease both;
+}
+
+/* Retrasos escalonados */
+.delay-100 {
+    animation-delay: 100ms;
+}
+
+.delay-200 {
+    animation-delay: 200ms;
+}
+
+.delay-300 {
+    animation-delay: 300ms;
+}
+
+  /* Aparición durante la navegación */
+.reveal-visible {
+    animation: fadeInUp 500ms ease both;
+}
+
+/* Accesibilidad */
+@media (prefers-reduced-motion: reduce) {
+        .animate-fade,
+        .animate-up,
+        .reveal-visible {
+        animation: none;
+        opacity: 1;
+        transform: none;
+        }
+}

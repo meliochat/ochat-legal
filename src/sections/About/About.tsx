@@ -35,7 +35,7 @@ const values = [
         >
             <div className={styles.container}>
                 {/* Fotografía profesional */}
-                <div className={styles.visual}>
+                <div className={styles.visual} data-reveal>
                     <div className={styles.imageFrame}>
                         <img
                             src={aboutImage}
@@ -57,7 +57,7 @@ const values = [
                 </div>
 
                 {/* Presentación profesional */}
-                <div className={styles.content}>
+                <div className={styles.content} data-reveal>
                     <span className={styles.eyebrow}>
                     Sobre mí
                     </span>
@@ -115,7 +115,7 @@ const values = [
                 </div>
 
                 {/* Matrículas profesionales */}
-                <div className={styles.registrations}>
+                <div className={styles.registrations} data-reveal>
                     <h3 className={styles.registrationsTitle}>
                     Matrículas profesionales
                     </h3>
@@ -148,7 +148,7 @@ const values = [
                 </div>
 
                 {/* Valores profesionales y contacto */}
-                <div className={styles.actions}>
+                <div className={styles.actions} data-reveal>
                     <div className={styles.values}>
                     {values.map((value) => {
                         const Icon = value.icon
@@ -167,7 +167,7 @@ const values = [
                 </div>
 
                 {/* Frase personal */}
-                <blockquote className={styles.quote}>
+                <blockquote className={styles.quote} data-reveal>
                     <Quote
                     className={styles.quoteIcon}
                     aria-hidden="true"

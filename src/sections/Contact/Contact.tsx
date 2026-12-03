@@ -19,7 +19,7 @@ function Contact() {
             <div className={styles.container}>
 
                 {/* Encabezado */}
-                <div className={styles.heading}>
+                <div className={styles.heading} data-reveal>
                     <span className={styles.eyebrow}>
                         Contacto
                     </span>
@@ -36,7 +36,7 @@ function Contact() {
 
                 <div className={styles.grid}>
                     {/* Información de contacto */}
-                    <div className={styles.information}>
+                    <div className={styles.information} data-reveal>
                         <h3 className={styles.subtitle}>
                             Contactá con el estudio
                         </h3>

@@ -5,8 +5,10 @@ import Services from './sections/Services/Services'
 import About from './sections/About/About'
 import FAQ from './sections/FAQ/FAQ'
 import Contact from './sections/Contact/Contact'
+import { useScrollReveal } from './hooks/useScrollReveal'
 
 function App() {
+  useScrollReveal()
   return (
     <>
       <Header />

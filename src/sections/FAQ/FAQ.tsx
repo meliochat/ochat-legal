@@ -20,7 +20,7 @@ function FAQ() {
         >
             <div className={styles.container}>
                 {/* Encabezado */}
-                <div className={styles.heading}>
+                <div className={styles.heading} data-reveal>
                     <span className={styles.eyebrow}>
                         Resolvé tus dudas
                     </span>
@@ -90,7 +90,7 @@ function FAQ() {
                 </div>
 
                 {/* Transición hacia Contacto */}
-                <div className={styles.footer}>
+                <div className={styles.footer} data-reveal>
                     <h3 className={styles.footerTitle}>
                         ¿Todavía tenés dudas?
                     </h3>

@@ -22,38 +22,38 @@ function Hero() {
                     Estudio Jurídico · Corrientes
                     </span>
 
-                    <h1 id="hero-title" className={styles.title}>
+                    <h1 id="hero-title" className={`${styles.title} animate-up`}>
                     Derechos que merecen ser{' '}
                     <em>escuchados.</em>
                     </h1>
 
-                    <p className={styles.description}>
+                    <p className={`${styles.description} animate-up delay-100`}>
                     Asesoramiento jurídico y previsional.
                     Te acompaño a comprender tus derechos
                     y dar el siguiente paso con claridad
                     y confianza.
                     </p>
 
-                    <div className={styles.actions}>
-                    <Button
-                        theme="dark"
-                        onClick={handleAppointment}
-                    >
-                        Solicitar un turno
-                        <ArrowUpRight size={20} aria-hidden="true" />
-                    </Button>
+                    <div className={`${styles.actions} animate-up delay-200`}>
+                        <Button
+                            theme="dark"
+                            onClick={handleAppointment}
+                        >
+                            Solicitar un turno
+                            <ArrowUpRight size={20} aria-hidden="true" />
+                        </Button>
 
-                    <Button
-                        variant="secondary"
-                        theme="dark"
-                        onClick={handleServices}
-                    >
-                        Encontrar orientación
-                        <ArrowDown size={20} aria-hidden="true" />
-                    </Button>
+                        <Button
+                            variant="secondary"
+                            theme="dark"
+                            onClick={handleServices}
+                        >
+                            Encontrar orientación
+                            <ArrowDown size={20} aria-hidden="true" />
+                        </Button>
                     </div>
                 </div>
-                <div className={styles.visual}>
+                <div className={`${styles.visual} animate-fade delay-200`}>
                     <div className={styles.imageFrame}>
                         <img
                             src={heroImage}
@@ -72,7 +72,7 @@ function Hero() {
                         </div>
                 </div>
 
-                <div className={styles.info}>
+                <div className={`${styles.info} animate-fade delay-300`}>
                     <div className={styles.infoItem}>
                         <MapPin size={21} aria-hidden="true" />
                         <span>Corrientes, Argentina</span>
