@@ -6,11 +6,16 @@ import About from './sections/About/About'
 import FAQ from './sections/FAQ/FAQ'
 import Contact from './sections/Contact/Contact'
 import { useScrollReveal } from './hooks/useScrollReveal'
+import styles from './App.module.css'
 
 function App() {
   useScrollReveal()
   return (
     <>
+      <a href="#inicio" className={styles.skipLink}>
+        Saltar al contenido principal
+      </a>
+
       <Header />
 
       <main id="inicio">

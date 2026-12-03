@@ -107,9 +107,14 @@
         border-bottom: 1px solid rgba(198, 180, 154, 0.15);
     }
 
-    .navigation button{
+    /* Solo el turno ocupa el ancho del menú. Los controles de texto conservan su fila. */
+    .appointmentVisible {
         width: 100%;
         margin-top: var(--spacing-md);
+    }
+
+    .appointment button {
+        width: 100%;
     }
 }
 
@@ -145,16 +150,5 @@
     to {
         opacity: 1;
         transform: translateX(0);
-    }
-}
-
-@media (max-width: 85rem) {
-    .appointmentVisible {
-        width: 100%;
-        margin-top: var(--spacing-md);
-    }
-
-    .appointment button {
-        width: 100%;
     }
 }

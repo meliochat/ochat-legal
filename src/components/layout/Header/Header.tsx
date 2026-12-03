@@ -4,15 +4,8 @@ import Accessibility from '../../ui/Accessibility/Accessibility'
 import { useHeroVisibility } from '../../../hooks/useHeroVisibility'
 import Logo from '../../ui/Logo/Logo'
 import Button from '../../ui/Button/Button'
+import { navigation } from '../../../data/navigation'
 import styles from './Header.module.css'
-
-const navigation = [
-    { label: 'Inicio', href: '#inicio' },
-    { label: 'Servicios', href: '#servicios' },
-    { label: 'Sobre mí', href: '#sobre-mi' },
-    { label: 'Preguntas frecuentes', href: '#preguntas-frecuentes' },
-    { label: 'Contacto', href: '#contacto' },
-]
 
 function Header(){
     const [isMenuOpen, setIsMenuOpen] = useState(false)

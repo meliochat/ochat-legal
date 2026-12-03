@@ -2,16 +2,9 @@ import { ArrowUp, MessageCircle, Mail } from 'lucide-react'
 import Logo from '../../ui/Logo/Logo'
 import InstagramIcon from '../../../assets/icons/InstagramIcon'
 import { contact } from '../../../data/contact'
+import { navigation } from '../../../data/navigation'
 import { professional } from '../../../data/professional'
 import styles from './Footer.module.css'
-
-const navigation = [
-    { label: 'Inicio', href: '#inicio' },
-    { label: 'Servicios', href: '#servicios' },
-    { label: 'Sobre mí', href: '#sobre-mi' },
-    { label: 'Preguntas frecuentes', href: '#preguntas' },
-    { label: 'Contacto', href: '#contacto' },
-]
 
 function Footer() {
     const currentYear = new Date().getFullYear()

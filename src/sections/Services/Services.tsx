@@ -12,13 +12,31 @@ function Services() {
     )
 
     const detailRef = useRef<HTMLDivElement>(null)
+    const detailHeadingRef = useRef<HTMLHeadingElement>(null)
+    const cardRefs = useRef(new Map<string, HTMLButtonElement>())
+    const lastSelectedId = useRef<string | null>(null)
+
     useEffect(() => {
+        /* behavior auto evita un desplazamiento animado y respeta movimiento reducido. */
         if (selectedId !== null) {
             detailRef.current?.scrollIntoView({
                 block: 'start',
                 behavior: 'auto',
             })
+            detailHeadingRef.current?.focus({ preventScroll: true })
+        } else if (lastSelectedId.current !== null) {
+            const card = cardRefs.current.get(lastSelectedId.current)
+
+            if (card && document.activeElement !== card) {
+                card.focus({ preventScroll: true })
+                card.scrollIntoView({
+                    block: 'nearest',
+                    behavior: 'auto',
+                })
+            }
         }
+
+        lastSelectedId.current = selectedId
     }, [selectedId])
 
     function handleSelect(id: string) {
@@ -61,6 +79,13 @@ function Services() {
                         return (
                             <button
                                 key={service.id}
+                                ref={(element) => {
+                                    if (element) {
+                                        cardRefs.current.set(service.id, element)
+                                    } else {
+                                        cardRefs.current.delete(service.id)
+                                    }
+                                }}
                                 type="button"
                                 className={`${styles.card} ${
                                     isSelected ? styles.selected : ''
@@ -109,7 +134,9 @@ function Services() {
                         aria-label="Información del servicio seleccionado"
                     >
                         <div className={styles.detailHeader}>
-                            <h3>{selectedService.category}</h3>
+                            <h3 ref={detailHeadingRef} tabIndex={-1}>
+                                {selectedService.category}
+                            </h3>
 
                             <button
                                 type="button"
