@@ -1,0 +1,245 @@
+.section {
+    padding-block: var(--spacing-4xl);
+    background-color: var(--color-background);
+    color: var(--color-text);
+}
+
+.container {
+    max-width: var(--container-max-width);
+    margin-inline: auto;
+    padding-inline: var(--spacing-xl);
+}
+
+/* Encabezado */
+.heading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-2xl);
+    text-align: center;
+}
+
+.eyebrow {
+    color: var(--color-wine);
+    font-size: var(--text-sm);
+    font-weight: var(--font-weight-medium);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+
+.title {
+    font-size: clamp(2.25rem, 1.5rem + 2vw, 3.5rem);
+    font-weight: var(--font-weight-medium);
+}
+
+.description {
+    max-width: var(--content-max-width);
+    font-size: var(--text-base);
+    line-height: var(--leading-relaxed);
+}
+
+/* Cuadrícula */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--spacing-md);
+}
+
+/* Tarjetas */
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: var(--spacing-xl);
+    min-width: 0;
+    min-height: 12rem;
+    padding: var(--spacing-lg);
+    background-color: var(--color-white);
+    color: var(--color-text);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    text-align: left;
+    transition:
+        background-color var(--transition-normal),
+        border-color var(--transition-normal),
+        color var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.card:hover {
+    border-color: var(--color-wine);
+    box-shadow: var(--shadow-sm);
+}
+
+.cardTop {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--spacing-sm);
+    color: var(--color-wine);
+}
+
+.serviceIcon {
+    width: 2rem;
+    height: 2rem;
+    stroke-width: 1.5;
+}
+
+.cardContent {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+}
+
+.cardTitle {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-semibold);
+    line-height: 1.4;
+}
+
+.category {
+    color: var(--color-wine);
+    font-size: var(--text-sm);
+}
+
+/* Tarjeta seleccionada */
+.selected {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+    color: var(--color-white);
+}
+
+.selected .cardTop {
+    color: var(--color-champagne);
+}
+
+.selected .category {
+    color: var(--color-ivory);
+}
+
+/* Información del servicio */
+.detail {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--spacing-lg);
+    margin-top: var(--spacing-lg);
+    padding: var(--spacing-xl);
+    background-color: var(--color-white);
+    border: 1px solid var(--color-border);
+    border-left: 3px solid var(--color-primary);
+    border-radius: var(--radius-sm);
+    animation: detailEnter 250ms ease both;
+    scroll-margin-top: calc(
+        var(--header-height) + var(--spacing-xl)
+    );
+}
+
+.detailHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--spacing-md);
+    width: 100%;
+}
+
+.detailHeader h3 {
+    color: var(--color-primary);
+}
+
+.detail p {
+    max-width: var(--content-max-width);
+    line-height: var(--leading-relaxed);
+}
+
+.closeButton {
+    display: grid;
+    place-items: center;
+    min-width: 3rem;
+    min-height: 3rem;
+    background: transparent;
+    color: var(--color-primary);
+    border: none;
+    border-radius: var(--radius-sm);
+}
+
+.closeButton:hover {
+    background-color: var(--color-ivory);
+}
+
+@keyframes detailEnter {
+    from {
+        opacity: 0;
+        transform: translateY(-6px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Mensajes para lectores de pantalla */
+.announcement {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+/* Otras consultas */
+.otherConsultation {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-sm);
+    margin-top: var(--spacing-2xl);
+    padding-top: var(--spacing-lg);
+    border-top: 1px solid var(--color-border);
+}
+
+/* Tablets */
+@media (max-width: 64rem) {
+    .grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Celulares */
+@media (max-width: 40rem) {
+    .section {
+        padding-block: var(--spacing-2xl);
+    }
+
+    .container {
+        padding-inline: var(--spacing-md);
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        min-height: auto;
+        gap: var(--spacing-lg);
+    }
+
+    .detail {
+        padding: var(--spacing-lg);
+    }
+
+    .detail > button {
+        width: 100%;
+    }
+
+    .otherConsultation {
+        flex-direction: column;
+        text-align: center;
+    }
+}

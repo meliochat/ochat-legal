@@ -1,6 +1,6 @@
 import { ArrowUpRight, ArrowDown, MapPin, CalendarCheck } from 'lucide-react'
 
-import Button from '../../components/ui/Buttton/Button'
+import Button from '../../components/ui/Button/Button'
 import heroImage from '../../assets/images/yanina-hero.jpeg'
 
 import styles from './Hero.module.css'
