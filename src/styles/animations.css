@@ -44,18 +44,37 @@
     animation-delay: 300ms;
 }
 
-  /* Aparición durante la navegación */
+/* Revelado al entrar en pantalla. No usa la animación del Hero. */
+@keyframes revealIn {
+    from {
+        opacity: 0.94;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
 .reveal-visible {
-    animation: fadeInUp 500ms ease both;
+    animation: revealIn 500ms ease both;
+}
+
+/* Un control enfocado no puede quedar desplazado ni atenuado. */
+[data-reveal]:focus-within {
+    animation: none;
+    opacity: 1;
+    transform: none;
 }
 
 /* Accesibilidad */
 @media (prefers-reduced-motion: reduce) {
-        .animate-fade,
-        .animate-up,
-        .reveal-visible {
+    .animate-fade,
+    .animate-up,
+    .reveal-visible {
         animation: none;
         opacity: 1;
         transform: none;
-        }
+    }
 }

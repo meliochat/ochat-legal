@@ -2,6 +2,7 @@ import { ArrowUpRight, ArrowDown, MapPin, CalendarCheck } from 'lucide-react'
 
 import Button from '../../components/ui/Button/Button'
 import heroImage from '../../assets/images/yanina-hero.jpeg'
+import { professional } from '../../data/professional'
 
 import styles from './Hero.module.css'
 
@@ -63,11 +64,11 @@ function Hero() {
                     </div>
                     <div className={styles.imageCaption}>
                         <span className={styles.professionalName}>
-                            Yanina Ochat
+                            {professional.name}
                         </span>
 
                         <span className={styles.professionalRole}>
-                            Abogada
+                            {professional.profession}
                         </span>
                         </div>
                 </div>

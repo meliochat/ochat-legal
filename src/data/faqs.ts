@@ -1,4 +1,6 @@
-export const faqs = [
+import type { Faq } from '../types/faq.types'
+
+export const faqs: Faq[] = [
     {
         id: 'turnos',
         question: '¿Necesito solicitar un turno para ser atendido?',

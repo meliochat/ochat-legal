@@ -9,11 +9,14 @@ export function useHeroVisibility() {
 
         if (!hero || !header) return
 
-        function updateVisibility() {
-        const heroBottom = hero!.getBoundingClientRect().bottom
-        const headerBottom = header!.getBoundingClientRect().bottom
+        const heroElement = hero
+        const headerElement = header
 
-        setHasPassedHero(heroBottom <= headerBottom)
+        function updateVisibility() {
+            const heroBottom = heroElement.getBoundingClientRect().bottom
+            const headerBottom = headerElement.getBoundingClientRect().bottom
+
+            setHasPassedHero(heroBottom <= headerBottom)
         }
 
         updateVisibility()

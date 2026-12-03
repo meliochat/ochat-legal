@@ -1,4 +1,6 @@
-export const professional = {
+import type { Professional } from '../types/professional.types'
+
+export const professional: Professional = {
     name: 'Yanina Ochat',
     profession: 'Abogada',
     university: 'Universidad Nacional del Nordeste',

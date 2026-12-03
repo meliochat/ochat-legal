@@ -47,10 +47,11 @@
     margin-bottom: var(--spacing-md);
 }
 
-.header h2 {
+.panelTitle {
     font-family: var(--font-body);
     font-size: var(--text-base);
     font-weight: var(--font-weight-semibold);
+    line-height: var(--leading-tight);
 }
 
 .close {

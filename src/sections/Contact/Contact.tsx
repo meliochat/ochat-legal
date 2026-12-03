@@ -1,15 +1,10 @@
 import { MapPin, Phone, Mail, CalendarCheck, MessageCircle, ArrowUpRight, Navigation, } from 'lucide-react'
 import { contact } from '../../data/contact'
+import NewTabNotice from '../../components/ui/NewTabNotice/NewTabNotice'
 import styles from './Contact.module.css'
 import InstagramIcon from '../../assets/icons/InstagramIcon'
 
 function Contact() {
-    const whatsappMessage =
-        'Hola, quisiera recibir información para solicitar una consulta.'
-
-    const whatsappUrl =
-        `https://wa.me/${contact.whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`
-
     return (
         <section
             id="contacto"
@@ -60,6 +55,7 @@ function Contact() {
                                         className={styles.link}
                                     >
                                         {contact.address}
+                                        <NewTabNotice />
                                     </a>
                                 </div>
                             </div>
@@ -139,6 +135,7 @@ function Contact() {
                                         className={styles.link}
                                     >
                                         {contact.instagram}
+                                        <NewTabNotice />
                                     </a>
                                 </div>
                             </div>
@@ -146,7 +143,7 @@ function Contact() {
 
                         {/* WhatsApp */}
                         <a
-                            href={whatsappUrl}
+                            href={contact.whatsappUrl}
                             target="_blank"
                             rel="noopener noreferrer"
                             className={styles.whatsappButton}
@@ -156,6 +153,7 @@ function Contact() {
                                 aria-hidden="true"
                             />
                             Contactá por WhatsApp
+                            <NewTabNotice />
                             <ArrowUpRight
                                 size={18}
                                 aria-hidden="true"
@@ -192,6 +190,7 @@ function Contact() {
                                     aria-hidden="true"
                                 />
                                 Cómo llegar
+                                <NewTabNotice />
                                 <ArrowUpRight
                                     size={18}
                                     aria-hidden="true"

@@ -4,16 +4,11 @@ import InstagramIcon from '../../../assets/icons/InstagramIcon'
 import { contact } from '../../../data/contact'
 import { navigation } from '../../../data/navigation'
 import { professional } from '../../../data/professional'
+import { newTabNotice } from '../../ui/NewTabNotice/NewTabNotice'
 import styles from './Footer.module.css'
 
 function Footer() {
     const currentYear = new Date().getFullYear()
-
-    const whatsappMessage =
-        'Hola, quisiera recibir información para solicitar una consulta.'
-
-    const whatsappUrl =
-        `https://wa.me/${contact.whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`
 
     return (
         <footer className={styles.footer}>
@@ -35,17 +30,17 @@ function Footer() {
                         target="_blank"
                         rel="noopener noreferrer"
                         className={styles.socialLink}
-                        aria-label="Instagram del estudio"
+                        aria-label={`Instagram del estudio, ${newTabNotice}`}
                         >
                         <InstagramIcon />
                         </a>
 
                         <a
-                        href={whatsappUrl}
+                        href={contact.whatsappUrl}
                         target="_blank"
                         rel="noopener noreferrer"
                         className={styles.socialLink}
-                        aria-label="Contactar por WhatsApp"
+                        aria-label={`Contactar por WhatsApp, ${newTabNotice}`}
                         >
                         <MessageCircle aria-hidden="true" />
                         </a>
