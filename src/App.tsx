@@ -1,16 +1,13 @@
-import Logo from './components/ui/Logo/Logo'
+import Header from './components/layout/Header/Header'
 
 function App(){
   return (
-    <main
-      style={{
-        backgroundColor: 'var(--color-background-dark)',
-        padding: 'var(--spacing-xl)',
-        minHeight: '100vh',
-      }}
-    >
-      <Logo />
+    <>
+    <Header />
+    <main id="inicio">
+      {/* Aquí va la portada */}
     </main>
+    </>
   )
 }
 
