@@ -1,0 +1,306 @@
+/* Sección principal */
+.section {
+    padding-block: var(--spacing-4xl);
+    background-color: var(--color-obsidian);
+    color: var(--color-ivory);
+}
+
+.container {
+    max-width: var(--container-max-width);
+    margin-inline: auto;
+    padding-inline: var(--spacing-xl);
+}
+
+/* Encabezado */
+.heading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-3xl);
+    text-align: center;
+}
+
+.eyebrow {
+    color: var(--color-champagne);
+    font-size: var(--text-sm);
+    font-weight: var(--font-weight-medium);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+
+.title {
+    font-size: clamp(2.75rem, 1.8rem + 3vw, 4.5rem);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.15;
+}
+
+.title em {
+    color: var(--color-champagne);
+    font-weight: var(--font-weight-regular);
+}
+
+.description {
+    max-width: var(--content-max-width);
+    font-size: var(--text-base);
+    line-height: var(--leading-relaxed);
+}
+
+/* Distribución principal */
+.grid {
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    align-items: stretch;
+    gap: var(--spacing-3xl);
+}
+
+/* Información */
+.information {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--spacing-xl);
+    min-width: 0;
+}
+
+.subtitle {
+    color: var(--color-champagne);
+    font-size: var(--text-h2);
+    font-weight: var(--font-weight-medium);
+}
+
+.contactList {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+    width: 100%;
+}
+
+.contactItem {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    padding-bottom: var(--spacing-lg);
+    border-bottom: 1px solid rgba(198, 180, 154, 0.2);
+}
+
+.icon {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 3rem;
+    height: 3rem;
+    background-color: rgba(198, 180, 154, 0.06);
+    color: var(--color-champagne);
+    border: 1px solid rgba(198, 180, 154, 0.3);
+    border-radius: var(--radius-sm);
+}
+
+.icon svg {
+    width: 1.5rem;
+    height: 1.5rem;
+    stroke-width: 1.5;
+}
+
+.itemContent {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+    min-width: 0;
+}
+
+.label {
+    color: var(--color-champagne);
+    font-size: var(--text-sm);
+    font-weight: var(--font-weight-medium);
+}
+
+.text,
+.link {
+    color: var(--color-ivory);
+    font-size: var(--text-base);
+    line-height: var(--leading-normal);
+    overflow-wrap: anywhere;
+}
+
+.link {
+    text-decoration: none;
+    transition: color var(--transition-fast);
+}
+
+.link:hover {
+    color: var(--color-champagne);
+    text-decoration: underline;
+}
+
+/* Botón de WhatsApp */
+.whatsappButton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-md);
+    min-height: 3.5rem;
+    padding: var(--spacing-md) var(--spacing-lg);
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    border: 1px solid var(--color-wine);
+    border-radius: var(--radius-sm);
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    text-align: center;
+    text-decoration: none;
+    transition:
+        background-color var(--transition-normal),
+        border-color var(--transition-normal);
+}
+
+.whatsappButton:hover {
+    background-color: var(--color-wine);
+    border-color: var(--color-champagne);
+}
+
+.whatsappButton svg {
+    flex-shrink: 0;
+}
+
+/* Tarjeta del mapa */
+.mapCard {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: var(--spacing-sm);
+    border: 1px solid var(--color-champagne);
+    border-radius: var(--radius-sm);
+}
+
+.mapFrame {
+    position: relative;
+    flex: 1;
+    min-height: 25rem;
+    background-color: var(--color-ivory);
+    overflow: hidden;
+}
+
+.mapFrame iframe {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* Información debajo del mapa */
+.mapContent {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+    padding: var(--spacing-lg);
+}
+
+.mapHeading {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+}
+
+.mapHeading h3 {
+    color: var(--color-champagne);
+    font-size: var(--text-h3);
+    font-weight: var(--font-weight-medium);
+}
+
+.mapHeading p {
+    color: var(--color-ivory);
+    font-size: var(--text-sm);
+}
+
+.directions {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    min-height: 3rem;
+    padding-top: var(--spacing-md);
+    border-top: 1px solid rgba(198, 180, 154, 0.3);
+    color: var(--color-champagne);
+    font-weight: var(--font-weight-medium);
+    text-decoration: none;
+    transition: color var(--transition-fast);
+}
+
+.directions svg:last-child {
+    margin-left: auto;
+}
+
+.directions:hover {
+    color: var(--color-white);
+    text-decoration: underline;
+}
+
+/* Tablets */
+@media (max-width: 64rem) {
+    .grid {
+        gap: var(--spacing-xl);
+    }
+}
+
+/* Celulares */
+@media (max-width: 48rem) {
+    .section {
+        padding-block: var(--spacing-2xl);
+    }
+
+    .container {
+        padding-inline: var(--spacing-lg);
+    }
+
+    .heading {
+        margin-bottom: var(--spacing-2xl);
+    }
+
+    .grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: var(--spacing-2xl);
+    }
+
+    .information {
+        width: 100%;
+    }
+
+    .whatsappButton {
+        width: 100%;
+    }
+
+    .mapFrame {
+        min-height: 20rem;
+    }
+}
+
+/* Celulares pequeños */
+@media (max-width: 30rem) {
+    .container {
+        padding-inline: var(--spacing-md);
+    }
+
+    .contactItem {
+        align-items: flex-start;
+    }
+
+    .mapContent {
+        padding: var(--spacing-md);
+    }
+
+    .whatsappButton {
+        gap: var(--spacing-sm);
+        padding-inline: var(--spacing-md);
+    }
+}
+
+/* Accesibilidad */
+@media (prefers-reduced-motion: reduce) {
+    .link,
+    .whatsappButton,
+    .directions {
+        transition: none;
+    }
+}

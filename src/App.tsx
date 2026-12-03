@@ -1,8 +1,10 @@
 import Header from './components/layout/Header/Header'
+import Footer from './components/layout/Footer/Footer'
 import Hero from './sections/Hero/Hero'
 import Services from './sections/Services/Services'
 import About from './sections/About/About'
 import FAQ from './sections/FAQ/FAQ'
+import Contact from './sections/Contact/Contact'
 
 function App() {
   return (
@@ -14,7 +16,10 @@ function App() {
         <Services />
         <About />
         <FAQ />
+        <Contact />
       </main>
+
+      <Footer />
     </>
   )
 }
