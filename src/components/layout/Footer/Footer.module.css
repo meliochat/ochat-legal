@@ -207,3 +207,24 @@
         transform: none;
     }
 }
+
+/* Política de privacidad */
+
+.privacyLink {
+    color: var(--color-champagne);
+    font-size: var(--text-sm);
+    line-height: var(--leading-normal);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    transition: color var(--transition-fast);
+}
+
+.privacyLink:hover {
+    color: var(--color-white);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .privacyLink {
+        transition: none;
+    }
+}

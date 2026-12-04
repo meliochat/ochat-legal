@@ -13,20 +13,20 @@ export const professional: Professional = {
         {
             id: 'corrientes',
             jurisdiction: 'Corrientes',
-            number: 'N.º 8141',
+            number: 'N.º 8145',
             confirmed: true,
         },
         {
             id: 'chaco',
             jurisdiction: 'Chaco',
-            number: '',
-            confirmed: false,
+            number: 'N.º 5109',
+            confirmed: true,
         },
         {
             id: 'federal',
-            jurisdiction: 'Federal',
+            jurisdiction: 'Federal — S.C.J.N.',
             number: 'Tomo 116 · Folio 429',
-            confirmed: false,
+            confirmed: true,
         },
     ],
 }

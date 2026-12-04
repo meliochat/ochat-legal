@@ -1,9 +1,9 @@
 import { ArrowUpRight, ArrowDown, MapPin, CalendarCheck } from 'lucide-react'
-
 import Button from '../../components/ui/Button/Button'
 import heroImage from '../../assets/images/yanina-hero.webp'
 import { professional } from '../../data/professional'
-
+import heroSmall from '../../assets/images/yanina-hero-480.webp'
+import heroMedium from '../../assets/images/yanina-hero-960.webp'
 import styles from './Hero.module.css'
 
 function Hero() {
@@ -54,10 +54,22 @@ function Hero() {
                         </Button>
                     </div>
                 </div>
-                <div className={`${styles.visual} animate-fade delay-200`}>
+                <div className={styles.visual}>
                     <div className={styles.imageFrame}>
                         <img
                             src={heroImage}
+                            srcSet={`
+                                ${heroSmall} 480w,
+                                ${heroMedium} 960w,
+                                ${heroImage} 1370w
+                            `}
+                            sizes="
+                                (max-width: 30rem) calc(100vw - 2rem),
+                                (max-width: 48rem) min(calc(100vw - 3rem), 30rem),
+                                (max-width: 64rem) calc((100vw - 6rem) * 0.4),
+                                (max-width: 80rem) calc((100vw - 8rem) * 0.4),
+                                28.8rem
+                            "
                             alt="Retrato profesional de Yanina Ochat, abogada"
                             width={1370}
                             height={1674}

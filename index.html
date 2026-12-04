@@ -1,15 +1,92 @@
+
 <!doctype html>
 <html lang="es-AR">
   <head>
+    <!-- Configuración general -->
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Precarga de la fotografía principal -->
+    <link
+    rel="preload"
+    as="image"
+    type="image/webp"
+    fetchpriority="high"
+    imagesrcset="
+        /src/assets/images/yanina-hero-480.webp 480w,
+        /src/assets/images/yanina-hero-960.webp 960w,
+        /src/assets/images/yanina-hero.webp 1370w
+    "
+    imagesizes="
+        (max-width: 30rem) calc(100vw - 2rem),
+        (max-width: 48rem) min(calc(100vw - 3rem), 30rem),
+        (max-width: 64rem) calc((100vw - 6rem) * 0.4),
+        (max-width: 80rem) calc((100vw - 8rem) * 0.4),
+        28.8rem
+    "
+    />
     <meta name="theme-color" content="#19191D" />
-    <meta name="description" content="Estudio Jurídico Yanina Ochat en Corrientes, Asesoramiento previsional, jubilaciones, pensiones, reajustes, moratorias, amparos e indemnizaciones laborales." />
-    <title>Yanina Ochat | Estudio Jurídico</title>
+
+    <!-- Identidad visual -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- SEO -->
+    <title>Yanina Ochat | Abogada Previsional en Corrientes</title>
+    <meta
+      name="description"
+      content="Asesoramiento jurídico previsional en Corrientes. Jubilaciones, pensiones, reajustes y amparos. 20 años de trayectoria profesional."
+    />
+    <meta name="author" content="Yanina Ochat" />
+    <meta name="robots" content="index, follow" />
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_AR" />
+    <meta property="og:site_name" content="Yanina Ochat — Estudio Jurídico" />
+    <meta
+      property="og:title"
+      content="Yanina Ochat | Estudio Jurídico"
+    />
+    <meta
+      property="og:description"
+      content="Asesoramiento jurídico previsional en Corrientes. Derechos que merecen ser escuchados."
+    />
+
+    <!-- Twitter / X Cards -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Yanina Ochat | Estudio Jurídico"
+    />
+    <meta
+      name="twitter:description"
+      content="Asesoramiento jurídico previsional en Corrientes. Derechos que merecen ser escuchados."
+    />
+
+    <!-- Datos estructurados del estudio jurídico -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "LegalService",
+        "name": "Yanina Ochat — Estudio Jurídico",
+        "description": "Estudio jurídico dedicado al asesoramiento jurídico previsional, jubilaciones, pensiones, reajustes, moratorias, amparos e indemnizaciones laborales.",
+        "telephone": "+5493794747051",
+        "email": "dra.yaninaochat@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Cazadores Correntinos 4436",
+          "addressLocality": "Corrientes",
+          "addressRegion": "Corrientes",
+          "addressCountry": "AR"
+        },
+        "sameAs": [
+          "https://www.instagram.com/yaninaochat/"
+        ],
+        "slogan": "Derechos que merecen ser escuchados."
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
+

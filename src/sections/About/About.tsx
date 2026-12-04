@@ -2,6 +2,8 @@ import { HeartHandshake, Scale, MessageCircle, Quote, GraduationCap } from 'luci
 import aboutImage from '../../assets/images/yanina-about.webp'
 import { professional } from '../../data/professional'
 import styles from './About.module.css'
+import aboutSmall from '../../assets/images/yanina-about-480.webp'
+import aboutMedium from '../../assets/images/yanina-about-960.webp'
 
 const values = [
     {
@@ -39,7 +41,19 @@ const values = [
                     <div className={styles.imageFrame}>
                         <img
                             src={aboutImage}
-                            alt="Retrato de Yanina Ochat, abogada"
+                            srcSet={`
+                                ${aboutSmall} 480w,
+                                ${aboutMedium} 960w,
+                                ${aboutImage} 1928w
+                            `}
+                            sizes="
+                                auto,
+                                (max-width: 30rem) calc(100vw - 2rem),
+                                (max-width: 48rem) min(calc(100vw - 3rem), 28rem),
+                                (max-width: 80rem) 43vw,
+                                32rem
+                            "
+                            alt="Retrato profesional de Yanina Ochat, abogada"
                             width={1928}
                             height={1782}
                             loading="lazy"

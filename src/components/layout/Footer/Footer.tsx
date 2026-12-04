@@ -77,6 +77,12 @@ function Footer() {
                 {/* Derechos reservados */}
                 <div className={styles.bottom}>
                     <div className={styles.copyright}>
+                        <a
+                            href="/privacidad.html"
+                            className={styles.privacyLink}
+                        >
+                            Política de privacidad
+                        </a>
                         <p>
                         © {currentYear} {professional.name}
                         {' — Estudio Jurídico.'}
