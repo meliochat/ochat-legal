@@ -1,7 +1,7 @@
 import { ArrowUpRight, ArrowDown, MapPin, CalendarCheck } from 'lucide-react'
 
 import Button from '../../components/ui/Button/Button'
-import heroImage from '../../assets/images/yanina-hero.jpeg'
+import heroImage from '../../assets/images/yanina-hero.webp'
 import { professional } from '../../data/professional'
 
 import styles from './Hero.module.css'
@@ -59,6 +59,8 @@ function Hero() {
                         <img
                             src={heroImage}
                             alt="Retrato profesional de Yanina Ochat, abogada"
+                            width={1370}
+                            height={1674}
                             fetchPriority="high"
                         />
                     </div>

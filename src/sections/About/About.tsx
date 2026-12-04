@@ -1,5 +1,5 @@
 import { HeartHandshake, Scale, MessageCircle, Quote, GraduationCap } from 'lucide-react'
-import aboutImage from '../../assets/images/yanina-about.jpeg'
+import aboutImage from '../../assets/images/yanina-about.webp'
 import { professional } from '../../data/professional'
 import styles from './About.module.css'
 
@@ -40,6 +40,8 @@ const values = [
                         <img
                             src={aboutImage}
                             alt="Retrato de Yanina Ochat, abogada"
+                            width={1928}
+                            height={1782}
                             loading="lazy"
                             decoding="async"
                         />

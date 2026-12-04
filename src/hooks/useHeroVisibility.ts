@@ -11,31 +11,44 @@ export function useHeroVisibility() {
 
         const heroElement = hero
         const headerElement = header
+        let frame = 0
 
         function updateVisibility() {
+            frame = 0
+
             const heroBottom = heroElement.getBoundingClientRect().bottom
             const headerBottom = headerElement.getBoundingClientRect().bottom
+            const nextValue = heroBottom <= headerBottom
 
-            setHasPassedHero(heroBottom <= headerBottom)
+            setHasPassedHero((current) =>
+                current === nextValue ? current : nextValue
+            )
         }
 
-        updateVisibility()
+        function requestUpdate() {
+            if (frame !== 0) return
 
-        window.addEventListener('scroll', updateVisibility, {
-        passive: true,
+            frame = window.requestAnimationFrame(updateVisibility)
+        }
+
+        requestUpdate()
+
+        window.addEventListener('scroll', requestUpdate, {
+            passive: true,
         })
 
-        window.addEventListener('resize', updateVisibility)
+        window.addEventListener('resize', requestUpdate)
 
-        const resizeObserver = new ResizeObserver(updateVisibility)
+        const resizeObserver = new ResizeObserver(requestUpdate)
 
-        resizeObserver.observe(hero)
-        resizeObserver.observe(header)
+        resizeObserver.observe(heroElement)
+        resizeObserver.observe(headerElement)
 
         return () => {
-        window.removeEventListener('scroll', updateVisibility)
-        window.removeEventListener('resize', updateVisibility)
-        resizeObserver.disconnect()
+            window.cancelAnimationFrame(frame)
+            window.removeEventListener('scroll', requestUpdate)
+            window.removeEventListener('resize', requestUpdate)
+            resizeObserver.disconnect()
         }
     }, [])
 

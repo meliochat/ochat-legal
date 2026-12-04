@@ -21,9 +21,12 @@
 
 /* Fotografía */
 .visual {
+    grid-area: visual;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
     min-width: 0;
-    align-self: start;
-
+    align-self: stretch;
 }
 
 .imageFrame {
@@ -61,9 +64,11 @@
 
 /* Contenido */
 .content {
+    grid-area: content;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
+    justify-content: center;
     gap: var(--spacing-lg);
     min-width: 0;
 }
@@ -91,118 +96,6 @@
     max-width: var(--content-max-width);
     font-size: var(--text-base);
     line-height: var(--leading-relaxed);
-}
-
-/* Valores profesionales */
-.values {
-    display: flex;
-    flex-direction: column;
-    gap: var(--spacing-lg);
-    width: 100%;
-    padding-block: var(--spacing-lg);
-    border-top: 1px solid var(--color-border);
-    border-bottom: 1px solid var(--color-border);
-}
-
-.value {
-    display: flex;
-    align-items: center;
-    gap: var(--spacing-md);
-    color: var(--color-primary);
-    font-size: var(--text-base);
-    font-weight: var(--font-weight-medium);
-}
-
-.value svg {
-    flex-shrink: 0;
-    color: var(--color-wine);
-    stroke-width: 1.5;
-}
-
-/* Frase personal */
-.quote {
-    grid-column: 1 / -1;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: var(--spacing-lg);
-    margin: 0;
-    padding: var(--spacing-3xl);
-    background-color: var(--color-primary);
-    color: var(--color-ivory);
-    text-align: center;
-}
-
-.quoteIcon {
-    width: 2.5rem;
-    height: 2.5rem;
-    color: var(--color-champagne);
-    stroke-width: 1.2;
-}
-
-.quote p {
-    max-width: 42rem;
-    font-family: var(--font-heading);
-    font-size: clamp(1.75rem, 1.2rem + 1.5vw, 2.75rem);
-    font-style: italic;
-    line-height: 1.4;
-}
-
-.quote cite {
-    color: var(--color-champagne);
-    font-family: var(--font-body);
-    font-size: var(--text-sm);
-    font-style: normal;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-}
-
-/* Tablets */
-@media (max-width: 64rem) {
-    .container {
-        gap: var(--spacing-xl);
-    }
-}
-
-/* Celulares */
-@media (max-width: 48rem) {
-    .section {
-        padding-block: var(--spacing-2xl);
-    }
-
-    .container {
-        grid-template-columns: 1fr;
-        padding-inline: var(--spacing-lg);
-        gap: var(--spacing-xl);
-    }
-
-    .visual {
-        width: 100%;
-        max-width: 28rem;
-        margin-inline: auto;
-    }
-
-    .imageFrame {
-        aspect-ratio: 1 / 1;
-    }
-
-    .content > button {
-        width: 100%;
-    }
-
-    .quote {
-        padding: var(--spacing-xl);
-    }
-}
-
-@media (max-width: 30rem) {
-    .container {
-        padding-inline: var(--spacing-md);
-    }
-
-    .quote {
-        padding: var(--spacing-lg);
-    }
 }
 
 /* Formación y trayectoria profesional */
@@ -252,10 +145,38 @@
     stroke-width: 1.5;
 }
 
-/* Matrículas profesionales */
-.registrations {
+/* Valores profesionales */
+.values {
     display: flex;
     flex-direction: column;
+    gap: var(--spacing-lg);
+    width: 100%;
+    padding-block: var(--spacing-lg);
+    border-top: 1px solid var(--color-border);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.value {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    color: var(--color-primary);
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+}
+
+.value svg {
+    flex-shrink: 0;
+    color: var(--color-wine);
+    stroke-width: 1.5;
+}
+
+/* Matrículas profesionales */
+.registrations {
+    grid-area: registrations;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
     width: 100%;
     padding: var(--spacing-lg);
     border: 1px solid var(--color-border);
@@ -308,36 +229,7 @@
     font-style: italic;
 }
 
-@media (max-width: 30rem) {
-    .credentials {
-        grid-template-columns: 1fr;
-    }
-
-    .registrations {
-        padding: var(--spacing-md);
-    }
-}
-
-/* Distribución de las áreas */
-.visual {
-    grid-area: visual;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    min-width: 0;
-    align-self: stretch;
-}
-
-.content {
-    grid-area: content;
-    justify-content: center;
-}
-
-.registrations {
-    grid-area: registrations;
-    justify-content: space-between;
-}
-
+/* Acciones */
 .actions {
     grid-area: actions;
     display: flex;
@@ -348,11 +240,57 @@
     min-width: 0;
 }
 
+/* Frase personal */
 .quote {
     grid-area: quote;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-lg);
+    margin: 0;
+    padding: var(--spacing-3xl);
+    background-color: var(--color-primary);
+    color: var(--color-ivory);
+    text-align: center;
 }
 
+.quoteIcon {
+    width: 2.5rem;
+    height: 2.5rem;
+    color: var(--color-champagne);
+    stroke-width: 1.2;
+}
+
+.quote p {
+    max-width: 42rem;
+    font-family: var(--font-heading);
+    font-size: clamp(1.75rem, 1.2rem + 1.5vw, 2.75rem);
+    font-style: italic;
+    line-height: 1.4;
+}
+
+.quote cite {
+    color: var(--color-champagne);
+    font-family: var(--font-body);
+    font-size: var(--text-sm);
+    font-style: normal;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+/* Tablets */
+@media (max-width: 64rem) {
+    .container {
+        gap: var(--spacing-xl);
+    }
+}
+
+/* Celulares */
 @media (max-width: 48rem) {
+    .section {
+        padding-block: var(--spacing-2xl);
+    }
+
     .container {
         grid-template-columns: minmax(0, 1fr);
         grid-template-areas:
@@ -361,14 +299,39 @@
             "registrations"
             "actions"
             "quote";
+        padding-inline: var(--spacing-lg);
         gap: var(--spacing-xl);
     }
 
-    .actions > button {
+    .visual {
         width: 100%;
+        max-width: 28rem;
+        margin-inline: auto;
+    }
+
+    .imageFrame {
+        aspect-ratio: 1 / 1;
+    }
+
+    .quote {
+        padding: var(--spacing-xl);
+    }
+}
+
+@media (max-width: 30rem) {
+    .container {
+        padding-inline: var(--spacing-md);
+    }
+
+    .quote {
+        padding: var(--spacing-lg);
+    }
+
+    .credentials {
+        grid-template-columns: 1fr;
     }
 
     .registrations {
-        width: 100%;
+        padding: var(--spacing-md);
     }
 }

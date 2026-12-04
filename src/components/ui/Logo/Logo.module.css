@@ -30,6 +30,12 @@
     text-transform: uppercase;
 }
 
+@media (max-width: 30rem) {
+    .subtitle {
+        line-height: var(--leading-tight);
+    }
+}
+
 /* Variantes del logo */
 .light{
     color: var(--color-champagne);

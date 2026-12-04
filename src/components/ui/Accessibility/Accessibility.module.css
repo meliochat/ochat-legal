@@ -67,12 +67,14 @@
 
 .controls {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
     gap: var(--spacing-sm);
 }
 
 .controls button {
+    flex: 0 0 auto;
     min-width: 3rem;
     min-height: 3rem;
     background: var(--color-white);
@@ -122,7 +124,7 @@
     outline-color: var(--color-primary);
 }
 
-@media (max-width: 75rem) {
+@container site-header (max-width: 75rem) {
     .wrapper {
         width: 100%;
     }

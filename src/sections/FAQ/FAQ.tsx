@@ -74,8 +74,10 @@ function FAQ() {
                         <div
                         id={`faq-answer-${faq.id}`}
                         className={styles.answerWrapper}
-                        role="region"
-                        aria-labelledby={`faq-button-${faq.id}`}
+                        role={isOpen ? 'region' : undefined}
+                        aria-labelledby={
+                            isOpen ? `faq-button-${faq.id}` : undefined
+                        }
                         inert={!isOpen}
                         >
                             <div className={styles.answerInner}>
