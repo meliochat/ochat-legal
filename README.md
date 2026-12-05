@@ -121,7 +121,7 @@ Los resultados corresponden a pruebas de laboratorio y pueden variar según las 
 Clonar el repositorio:
 
 ```bash
-git clone https://github.com/meliochat/ochat-legal.git
+git clone https://github.com/meliochat/yanina-ochat-web.git
 cd ochat-legal
 ```
 
