@@ -168,11 +168,29 @@ function PrivacyPolicy() {
                             </p>
 
                             <p>
-                                El proveedor de alojamiento web también
-                                puede procesar información técnica
-                                necesaria para el funcionamiento y la
-                                seguridad del sitio.
+                                El sitio utiliza los servicios de Cloudflare
+                                para su alojamiento, distribución de contenido,
+                                rendimiento y seguridad. Este proveedor puede
+                                procesar información técnica, como direcciones IP,
+                                solicitudes de conexión y registros de red,
+                                necesarios para la prestación de dichos servicios.
                             </p>
+
+                            <p>
+                                Asimismo, utilizamos Cloudflare Web Analytics
+                                para obtener estadísticas de visitas y rendimiento
+                                del sitio, con la finalidad de mejorar la experiencia
+                                de navegación y la accesibilidad.
+                            </p>
+
+                            <p>
+                                Según la documentación del proveedor, esta
+                                herramienta de análisis no utiliza cookies ni
+                                técnicas de identificación individual mediante
+                                huellas digitales del navegador con fines
+                                estadísticos.
+                            </p>
+
 
                             <ul>
                                 <li>
@@ -190,6 +208,11 @@ function PrivacyPolicy() {
                                 <li>
                                     <a href="https://privacycenter.instagram.com/policy/">
                                         Política de privacidad de Instagram
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://www.cloudflare.com/privacypolicy/">
+                                        Política de privacidad de Cloudflare
                                     </a>
                                 </li>
                             </ul>
@@ -216,6 +239,12 @@ function PrivacyPolicy() {
                                 al sitio pueden utilizar cookies u otras
                                 tecnologías de almacenamiento conforme
                                 a sus respectivas políticas.
+                            </p>
+
+                            <p>
+                                Cloudflare Web Analytics no utiliza cookies
+                                ni almacenamiento local para recopilar
+                                métricas de navegación.
                             </p>
                         </section>
 
@@ -263,6 +292,13 @@ function PrivacyPolicy() {
                                 La versión vigente estará disponible
                                 mediante el enlace de política de
                                 privacidad del sitio web.
+                            </p>
+
+                            <p>
+                                <strong>Última actualización:</strong>{' '}
+                                <time dateTime="2026-12-04">
+                                    4 de diciembre de 2026
+                                </time>.
                             </p>
                         </section>
                     </div>
